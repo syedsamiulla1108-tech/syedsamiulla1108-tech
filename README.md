@@ -17,7 +17,7 @@ My primary areas of interest include Machine Learning, Generative AI, Agentic AI
 - 📊 Data Analysis & Visualization
 - ☁️ AI Application Development
 - 🚀 Problem Solving
-- 💡 Software Developmen
+- 💡 Software Development
 
 ## 🌱 Currently Learning
 
