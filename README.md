@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="./header-aurora.svg" alt="Syed Samiulla - Computer Science Engineering Student" width="100%" />
-</p>
-# Hi there 👋, I'm Syed Samiulla
-
 ## 🚀 About Me
 
 I am a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, and building innovative technology that creates real-world impact. I enjoy transforming ideas into intelligent solutions through coding, continuous learning, and practical problem-solving.
