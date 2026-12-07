@@ -1,19 +1,21 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=100&section=header&text=Welcome%20to%20my%20profile&fontSize=32&fontColor=ffffff" width="100%">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header" width="100%">
-
-<img src="https://images.weserv.nl/?url=https://github.com/syedsamiulla1108-tech.png&w=200&h=200&fit=cover&mask=circle" width="150" alt="Syed Samiulla">
-
-<h1>Syed Samiulla</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Python+Full+Stack+Developer">
-
-<br>
-
-<img src="https://img.shields.io/badge/📍_Mysuru,_India-0f2027?style=for-the-badge">
-<img src="https://komarev.com/ghpvc/?username=syedsamiulla1108-tech&label=Profile+Views&color=2c5364&style=for-the-badge">
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="230">
+      <img src="https://images.weserv.nl/?url=https://github.com/syedsamiulla1108-tech.png&w=200&h=200&fit=cover&mask=circle" width="160" alt="Syed Samiulla"><br>
+      <b>Syed Samiulla</b><br>
+      <sub>📍 Mysuru, India</sub>
+    </td>
+    <td>
+      👋 Hi, I'm <b>Syed Samiulla</b><br><br>
+      🎓 Computer Science Engineering student<br>
+      🤖 Passionate about AI, Machine Learning and Generative AI<br>
+      🐍 Python Full Stack Developer<br>
+      🚀 Building intelligent solutions with real-world impact
+    </td>
+  </tr>
+</table>
 
 # Hi there 👋, I'm Syed Samiulla
 
