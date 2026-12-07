@@ -1,4 +1,4 @@
-# **Hi there, I'm Samiulla! 👋**
+# **Hi there, I'm Samiulla! **
 
 ## 🚀 About Me
 
