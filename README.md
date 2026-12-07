@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25&height=200&section=header&text=Syed%20Samiulla&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python%20Developer&descSize=18" width="100%">
+</p>
+
 # Hi there 👋, I'm Syed Samiulla
 
 ## 🚀 About Me
