@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./header-aurora.svg" alt="Syed Samiulla - Computer Science Engineering Student" width="100%" />
+</p>
 # Hi there 👋, I'm Syed Samiulla
 
 ## 🚀 About Me
