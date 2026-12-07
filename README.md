@@ -1,3 +1,5 @@
+Hi there, I'm Samiulla! 👋
+
 ## 🚀 About Me
 
 I am a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, and building innovative technology that creates real-world impact. I enjoy transforming ideas into intelligent solutions through coding, continuous learning, and practical problem-solving.
