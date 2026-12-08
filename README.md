@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="header-neural.svg" width="100%" alt="Syed Samiulla">
+</p>
+
 # Hi there, I'm Samiulla!👋
 
 ## 🚀 About Me
