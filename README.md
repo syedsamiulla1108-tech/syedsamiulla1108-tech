@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Syed Samiulla, Computer Science Engineering student" xmlns:c2pa="http://c2pa.org/manifest">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#14203d"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25&height=200&section=header&text=Syed%20Samiulla&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python%20Developer&descSize=18" width="100%">
+</p>
    
 # Hi there, I'm Samiulla!👋
 
