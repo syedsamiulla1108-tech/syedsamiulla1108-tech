@@ -1,6 +1,21 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25&height=200&section=header&text=Syed%20Samiulla&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python%20Developer&descSize=18" width="100%">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=100&section=header&text=Welcome%20to%20my%20profile&fontSize=32&fontColor=ffffff" width="100%">
+
+<table align="center">
+  <tr>
+    <td align="center" width="230">
+      <img src="https://images.weserv.nl/?url=https://github.com/syedsamiulla1108-tech.png&w=200&h=200&fit=cover&mask=circle" width="160" alt="Syed Samiulla"><br>
+      <b>Syed Samiulla</b><br>
+      <sub>📍 Mysuru, India</sub>
+    </td>
+    <td>
+      👋 Hi, I'm <b>Syed Samiulla</b><br><br>
+      🎓 Computer Science Engineering student<br>
+      🤖 Passionate about AI, Machine Learning and Generative AI<br>
+      🐍 Python Full Stack Developer<br>
+      🚀 Building intelligent solutions with real-world impact
+    </td>
+  </tr>
+</table>
    
 # Hi there, I'm Samiulla!👋
 
