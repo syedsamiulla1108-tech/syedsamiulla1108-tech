@@ -1,21 +1,17 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=100&section=header&text=Welcome%20to%20my%20profile&fontSize=32&fontColor=ffffff" width="100%">
-
-<table align="center">
+<div align="center">
+<table>
   <tr>
-    <td align="center" width="230">
-      <img src="https://images.weserv.nl/?url=https://github.com/syedsamiulla1108-tech.png&w=200&h=200&fit=cover&mask=circle" width="160" alt="Syed Samiulla"><br>
-      <b>Syed Samiulla</b><br>
-      <sub>📍 Mysuru, India</sub>
+    <td align="center" valign="middle">
+      <img src="https://images.weserv.nl/?url=https://github.com/syedsamiulla1108-tech.png&w=260&h=260&fit=cover&mask=circle" width="200" alt="Syed Samiulla">
     </td>
-    <td>
-      👋 Hi, I'm <b>Syed Samiulla</b><br><br>
-      🎓 Computer Science Engineering student<br>
-      🤖 Passionate about AI, Machine Learning and Generative AI<br>
-      🐍 Python Full Stack Developer<br>
-      🚀 Building intelligent solutions with real-world impact
+    <td valign="middle">
+      <img src="profile-card.svg" width="640" alt="Syed Samiulla profile card">
     </td>
   </tr>
 </table>
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,react,nextjs,flutter,docker,aws,vercel,pytorch,tensorflow,git,github&theme=dark" alt="Tech icons">
+</div>
    
 # Hi there, I'm Samiulla!👋
 
