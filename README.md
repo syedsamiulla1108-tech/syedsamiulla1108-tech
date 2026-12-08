@@ -1,7 +1,17 @@
-<p align="center">
-  <img src="header-neural.svg" width="100%" alt="Syed Samiulla">
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://images.weserv.nl/?url=https://github.com/syedsamiulla1108-tech.png&w=260&h=260&fit=cover&mask=circle" width="200" alt="Syed Samiulla">
+    </td>
+    <td valign="middle">
+      <img src="profile-card.svg" width="640" alt="Syed Samiulla profile card">
+    </td>
+  </tr>
+</table>
 
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,react,nextjs,flutter,docker,aws,vercel,pytorch,tensorflow,git,github&theme=dark" alt="Tech icons">
+</div>
 # Hi there, I'm Samiulla!👋
 
 ## 🚀 About Me
